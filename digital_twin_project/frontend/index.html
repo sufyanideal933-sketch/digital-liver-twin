@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Liver Twin</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f7f7f7;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 20px;
+            background: #2980b9;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        pre {
+            background: #eee;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Digital Liver Twin</h1>
+    <p>
+        AI-powered liver simulation platform for drug toxicity
+        and disease-specific response prediction.
+    </p>
+
+    <label>Liver Condition</label>
+    <select id="condition">
+        <option value="healthy">Healthy</option>
+        <option value="hepatitis">Hepatitis</option>
+        <option value="cirrhosis">Cirrhosis</option>
+    </select>
+
+    <label>Drug Dose (mg)</label>
+    <input type="number" id="dose" value="100">
+
+    <label>Intrinsic Clearance</label>
+    <input type="number" id="clearance" value="60">
+
+    <label>Hepatotoxicity Score</label>
+    <input type="number" id="toxicity" value="70">
+
+    <button onclick="runSimulation()">Simulate</button>
+
+    <pre id="result"></pre>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
